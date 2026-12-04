@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "[G마켓] AMD 라이젠 정품 멀티팩 R7 7800X3D CPU 쿨러미포함 (324,480원, 3,000원)",
+    "category": "smartphone",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-04T11:57:42",
+    "originalPrice": 324480,
+    "salePrice": 3000,
+    "store": "G마켓",
+    "productUrl": "https://link.gmarket.co.kr/ENfOuFRPCB",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-07T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  },
+  {
+    "id": 2,
+    "name": "[네이버] 퓨어그램 모공 클렌징폼 200ml (2,700원/멤버쉽무배)",
+    "category": "laptop",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-04T11:57:42",
+    "originalPrice": 3990,
+    "salePrice": 2700,
+    "store": "뽐뿌 핫딜",
+    "productUrl": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=754152",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-07T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  }
+]
