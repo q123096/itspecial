@@ -570,6 +570,15 @@
       "_added": "2026-07-12"
     },
     {
+      "keyword": "갤럭시 워치 신제품을",
+      "category": "wearable",
+      "priority": 3,
+      "sort": "date",
+      "_auto": true,
+      "_source": "naver_news",
+      "_added": "2026-12-07"
+    },
+    {
       "keyword": "RTX 5070 완본체",
       "category": "desktop",
       "priority": 1,
