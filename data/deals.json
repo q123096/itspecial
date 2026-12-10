@@ -1,27 +1,6 @@
 [
   {
     "id": 1,
-    "name": "[G마켓] 인텔 코어 울트라 7 270K Plus (401,500원, 2,500원)",
-    "category": "smartphone",
-    "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2026-12-10T01:56:03",
-    "originalPrice": 401500,
-    "salePrice": 2500,
-    "store": "G마켓",
-    "productUrl": "https://item.gmarket.co.kr/Item?goodscode=4865575131",
-    "affiliateUrl": "https://click.linkprice.com/click.php?m=gmarket&a=A100704947&l=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4865575131&l_cd1=B&l_cd2=1",
-    "expiresAt": "2026-12-13T23:59:00",
-    "tags": [
-      "핫딜",
-      "역대최저"
-    ],
-    "rating": 4.0,
-    "reviewCount": 0,
-    "inStock": true,
-    "freeShipping": false
-  },
-  {
-    "id": 2,
     "name": "[카카오] PS5 파판 레조넌스, 파판 택틱스 (48800, 33120/무)",
     "category": "smartphone",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
