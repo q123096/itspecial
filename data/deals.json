@@ -1,6 +1,27 @@
 [
   {
     "id": 1,
+    "name": "[네이버] 동물복지 수비드 닭가슴살 115g 3종 30팩 (52,000원/무료)",
+    "category": "smartphone",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-12T12:51:45",
+    "originalPrice": 52000,
+    "salePrice": 1733,
+    "store": "뽐뿌 핫딜",
+    "productUrl": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=756042",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-15T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  },
+  {
+    "id": 2,
     "name": "[카카오] PS5 파판 레조넌스, 파판 택틱스 (48800, 33120/무)",
     "category": "smartphone",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
