@@ -1,6 +1,27 @@
 [
   {
     "id": 1,
+    "name": "[쿠팡] 오리코(ORICO) 4in1 4포트 USB 3.0 원형 허브 YK2 2개 세트 (8,800원 / 개",
+    "category": "smartphone",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-15T17:28:32",
+    "originalPrice": 8800,
+    "salePrice": 4400,
+    "store": "쿠팡",
+    "productUrl": "https://www.coupang.com/vp/products/9784502203?vendorItemId=96210163183",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-18T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  },
+  {
+    "id": 2,
     "name": "[카카오] PS5 파판 레조넌스, 파판 택틱스 (48800, 33120/무)",
     "category": "smartphone",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
@@ -21,7 +42,7 @@
     "freeShipping": false
   },
   {
-    "id": 2,
+    "id": 3,
     "name": "[지마켓] 휴대폰 에어캡슐 범퍼 젤리케이스 3개 (3,900원/무료)",
     "category": "accessory",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
