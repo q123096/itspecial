@@ -1,48 +1,6 @@
 [
   {
     "id": 1,
-    "name": "[컴퓨존] 롱코 듀얼모터 모션데스트 T형 3STEP 1200 (319,130원/20,000원)",
-    "category": "smartphone",
-    "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2026-12-17T03:50:06",
-    "originalPrice": 319130,
-    "salePrice": 20000,
-    "store": "뽐뿌 핫딜",
-    "productUrl": "http://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=757160",
-    "affiliateUrl": "",
-    "expiresAt": "2026-12-20T23:59:00",
-    "tags": [
-      "핫딜",
-      "역대최저"
-    ],
-    "rating": 4.0,
-    "reviewCount": 0,
-    "inStock": true,
-    "freeShipping": false
-  },
-  {
-    "id": 2,
-    "name": "[G마켓] 산지직송 국내산 통영 생굴 3kg (1kgX3팩) (카드 21,810원/무료)",
-    "category": "gaming",
-    "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2026-12-17T03:50:06",
-    "originalPrice": 21810,
-    "salePrice": 7200,
-    "store": "G마켓",
-    "productUrl": "https://item.gmarket.co.kr/Item?goodscode=4941005581",
-    "affiliateUrl": "https://click.linkprice.com/click.php?m=gmarket&a=A100704947&l=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4941005581&l_cd1=B&l_cd2=1",
-    "expiresAt": "2026-12-20T23:59:00",
-    "tags": [
-      "핫딜",
-      "역대최저"
-    ],
-    "rating": 4.0,
-    "reviewCount": 0,
-    "inStock": true,
-    "freeShipping": false
-  },
-  {
-    "id": 3,
     "name": "[쿠팡] 오리코(ORICO) 4in1 4포트 USB 3.0 원형 허브 YK2 2개 세트 (8,800원 / 개",
     "category": "smartphone",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
@@ -63,7 +21,7 @@
     "freeShipping": false
   },
   {
-    "id": 4,
+    "id": 2,
     "name": "[지마켓] 휴대폰 에어캡슐 범퍼 젤리케이스 3개 (3,900원/무료)",
     "category": "accessory",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
