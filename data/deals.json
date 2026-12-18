@@ -10,30 +10,10 @@
     "store": "쿠팡",
     "productUrl": "https://www.coupang.com/vp/products/9784502203?vendorItemId=96210163183",
     "affiliateUrl": "",
-    "expiresAt": "2026-12-24T23:59:00",
+    "expiresAt": "2026-12-25T23:59:00",
     "tags": [
       "핫딜",
       "역대최저"
-    ],
-    "rating": 4.0,
-    "reviewCount": 0,
-    "inStock": true,
-    "freeShipping": false
-  },
-  {
-    "id": 2,
-    "name": "[지마켓] 휴대폰 에어캡슐 범퍼 젤리케이스 3개 (3,900원/무료)",
-    "category": "accessory",
-    "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2026-12-13T10:41:44",
-    "originalPrice": 4900,
-    "salePrice": 3900,
-    "store": "G마켓",
-    "productUrl": "https://item.gmarket.co.kr/Item?goodscode=4021698368",
-    "affiliateUrl": "https://click.linkprice.com/click.php?m=gmarket&a=A100704947&l=https%3A%2F%2Fitem.gmarket.co.kr%2FItem%3Fgoodscode%3D4021698368&l_cd1=B&l_cd2=1",
-    "expiresAt": "2026-12-16T23:59:00",
-    "tags": [
-      "핫딜"
     ],
     "rating": 4.0,
     "reviewCount": 0,
