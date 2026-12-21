@@ -258,6 +258,15 @@
       "_added": "2026-11-16"
     },
     {
+      "keyword": "아이폰 20",
+      "category": "smartphone",
+      "priority": 3,
+      "sort": "date",
+      "_auto": true,
+      "_source": "naver_news",
+      "_added": "2026-12-21"
+    },
+    {
       "keyword": "소니 WF-1000XM",
       "category": "audio",
       "priority": 2
@@ -377,6 +386,15 @@
       "priority": 3,
       "sort": "date",
       "min_price": 700000
+    },
+    {
+      "keyword": "LG 그램 프로",
+      "category": "laptop",
+      "priority": 3,
+      "sort": "date",
+      "_auto": true,
+      "_source": "naver_news",
+      "_added": "2026-12-21"
     },
     {
       "_group": "=== 태블릿 ==="
