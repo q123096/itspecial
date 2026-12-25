@@ -19,25 +19,5 @@
     "reviewCount": 0,
     "inStock": true,
     "freeShipping": false
-  },
-  {
-    "id": 2,
-    "name": "[롯데온] 나랑드사이다 제로 345ml 24캔 (12,800원/무료)",
-    "category": "smartphone",
-    "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2026-12-20T02:44:58",
-    "originalPrice": 12800,
-    "salePrice": 10000,
-    "store": "롯데온",
-    "productUrl": "https://www.lotteon.com/p/product/LO2646229849",
-    "affiliateUrl": "https://click.linkprice.com/click.php?m=lotteon&a=A100704947&l=0000&l_cd1=B&l_cd2=1",
-    "expiresAt": "2026-12-23T23:59:00",
-    "tags": [
-      "핫딜"
-    ],
-    "rating": 4.0,
-    "reviewCount": 0,
-    "inStock": true,
-    "freeShipping": false
   }
 ]
