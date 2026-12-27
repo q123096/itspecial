@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "id": 1,
+    "name": "[스팀] 디비니티 오리지널 신 12 꾸러미 87% 할인 (12,460원/다운로드)",
+    "category": "gaming",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-27T12:19:20",
+    "originalPrice": 95846,
+    "salePrice": 12460,
+    "store": "뽐뿌 핫딜",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759186",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-30T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  },
+  {
+    "id": 2,
+    "name": "[PS스토어] 파이널 판타지 7 리버스 PS5 스탠다드 85% 할인 (9,420원,무료)",
+    "category": "smartphone",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2026-12-27T12:19:20",
+    "originalPrice": 62800,
+    "salePrice": 9420,
+    "store": "뽐뿌 핫딜",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759057",
+    "affiliateUrl": "",
+    "expiresAt": "2026-12-30T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  }
+]
