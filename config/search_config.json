@@ -267,6 +267,15 @@
       "_added": "2026-12-21"
     },
     {
+      "keyword": "갤럭시 S27",
+      "category": "smartphone",
+      "priority": 3,
+      "sort": "date",
+      "_auto": true,
+      "_source": "naver_news",
+      "_added": "2026-12-28"
+    },
+    {
       "keyword": "소니 WF-1000XM",
       "category": "audio",
       "priority": 2
