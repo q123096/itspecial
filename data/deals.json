@@ -1,16 +1,16 @@
 [
   {
     "id": 1,
-    "name": "[스팀] 디비니티 오리지널 신 1,2 꾸러미 87% 할인 (12,460원/다운로드)",
+    "name": "[스팀] 토탈워: 워해머 3 최초 90% 할인 (6,000원/무료)",
     "category": "gaming",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2027-01-01T14:08:11",
-    "originalPrice": 95846,
-    "salePrice": 12460,
+    "addedAt": "2027-01-02T03:59:21",
+    "originalPrice": 60000,
+    "salePrice": 6000,
     "store": "뽐뿌 핫딜",
-    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759186",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=760063",
     "affiliateUrl": "",
-    "expiresAt": "2027-01-04T23:59:00",
+    "expiresAt": "2027-01-05T23:59:00",
     "tags": [
       "핫딜",
       "역대최저"
@@ -22,16 +22,16 @@
   },
   {
     "id": 2,
-    "name": "[다이렉트게임즈] 바이오하자드 RE:4 스팀키 78% 할인 (10,800원/무료)",
-    "category": "accessory",
+    "name": "[스팀] 디비니티 오리지널 신 1,2 꾸러미 87% 할인 (12,460원/다운로드)",
+    "category": "gaming",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2027-01-01T14:08:11",
-    "originalPrice": 49091,
-    "salePrice": 10800,
+    "addedAt": "2027-01-02T03:59:21",
+    "originalPrice": 95846,
+    "salePrice": 12460,
     "store": "뽐뿌 핫딜",
-    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759586",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759186",
     "affiliateUrl": "",
-    "expiresAt": "2027-01-04T23:59:00",
+    "expiresAt": "2027-01-05T23:59:00",
     "tags": [
       "핫딜",
       "역대최저"
@@ -43,16 +43,16 @@
   },
   {
     "id": 3,
-    "name": "[스팀] 킹덤 컴: 딜리버런스 2 역대 최저가 70% 할인 (18,240원/무료)",
-    "category": "gaming",
+    "name": "[다이렉트게임즈] 바이오하자드 RE:4 스팀키 78% 할인 (10,800원/무료)",
+    "category": "accessory",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
-    "addedAt": "2027-01-01T14:08:11",
-    "originalPrice": 60800,
-    "salePrice": 18240,
+    "addedAt": "2027-01-02T03:59:21",
+    "originalPrice": 49091,
+    "salePrice": 10800,
     "store": "뽐뿌 핫딜",
-    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759907",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759586",
     "affiliateUrl": "",
-    "expiresAt": "2027-01-04T23:59:00",
+    "expiresAt": "2027-01-05T23:59:00",
     "tags": [
       "핫딜",
       "역대최저"
@@ -64,6 +64,27 @@
   },
   {
     "id": 4,
+    "name": "[스팀] 킹덤 컴: 딜리버런스 2 역대 최저가 70% 할인 (18,240원/무료)",
+    "category": "gaming",
+    "image": "https://itspecial.co.kr/icons/icon-192.png",
+    "addedAt": "2027-01-02T03:59:21",
+    "originalPrice": 60800,
+    "salePrice": 18240,
+    "store": "뽐뿌 핫딜",
+    "productUrl": "https://www.ppomppu.co.kr/zboard/view.php?id=ppomppu&no=759907",
+    "affiliateUrl": "",
+    "expiresAt": "2027-01-05T23:59:00",
+    "tags": [
+      "핫딜",
+      "역대최저"
+    ],
+    "rating": 4.0,
+    "reviewCount": 0,
+    "inStock": true,
+    "freeShipping": false
+  },
+  {
+    "id": 5,
     "name": "[sk스토아] 에이지투웨니스 골드 볼륨샷 팩트 본품 2개+리필 3개+메이크업박스 (삼성카드 93,100원/무",
     "category": "smartphone",
     "image": "https://itspecial.co.kr/icons/icon-192.png",
